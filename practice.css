@@ -1,0 +1,4 @@
+*{margin: 0; padding: 0;}
+header{text-align: center; background-color: black; color: white; padding: 20px;}
+footer{background-color: white; color: black; padding: 50px;}
+#content{padding: 30px; background-color: lightgrey;}
